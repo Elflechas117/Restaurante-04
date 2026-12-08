@@ -1,0 +1,14 @@
+# Compilados y NetBeans privados
+build/
+dist/
+nbproject/private/
+*.class
+*.jar
+
+# Video (se entrega aparte como enlace publico)
+*.mp4
+
+# Temporales
+datos_test/
+.DS_Store
+Thumbs.db

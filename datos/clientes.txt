@@ -1,0 +1,5 @@
+GARM880514HJCRRN01|Mariana|Garcia Morales|3311112233|mariana.g@correo.mx|VIP / Membresía|Sin gluten|2026-10-05
+PERJ920320MJCLPZ04|Jorge|Perez Jimenez|3312223344|jorge.p@correo.mx|Reservación Confirmada|Alergia a mariscos|2026-10-12
+RODA970910MJCRMS07|Andrea|Rodriguez Diaz|3313334455|andrea.r@correo.mx|Comensal General|Ninguna|2026-11-01
+SANC901122HJCLNR02|Valeria|Sanchez Castro|3314445566|valeria.s@correo.mx|VIP / Membresía|Vegetariana|2026-11-10
+TORL950708MJCTRN09|Luis|Torres Navarro|3315556677|luis.t@correo.mx|Comensal General|Sin lactosa|2026-11-18

@@ -1,0 +1,4 @@
+GARC900412H71|Carlos|Garcia Ruiz|3312001122|carlos.garcia@restaurante.mx|Mesero Senior|Matutino|11500.0
+LOPE951103M88|Lucia|Lopez Mendoza|3318993344|lucia.lopez@restaurante.mx|Mesera|Vespertino|10200.0
+MOSA020819K12|Santiago|Moreno Sotelo|3314558899|santiago.moreno@restaurante.mx|Gerente de Piso|Vespertino|18500.0
+VEGA980225R45|Diego|Vega Torres|3317765544|diego.vega@restaurante.mx|Hostess / Caja|Nocturno|9800.0
